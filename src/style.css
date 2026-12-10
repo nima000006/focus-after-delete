@@ -1,0 +1,27 @@
+:root {
+  font: 16px/1.5 system-ui, sans-serif;
+  color: #17233c;
+  background: #eaf2f8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(52rem, 100% - 1.5rem); margin: clamp(1rem, 6vw, 4rem) auto; }
+header { margin-bottom: 1.5rem; }
+.eyebrow { color: #174b6b; font-size: .85rem; text-transform: uppercase; font-weight: 750; letter-spacing: .08em; }
+h1 { margin: 0; font-size: clamp(2rem, 7vw, 4rem); line-height: 1.15; }
+section, dialog { color: inherit; background: white; border: 1px solid #b5c7d7; border-radius: 1rem; padding: clamp(.85rem, 4vw, 2rem); }
+section h2, dialog h2 { margin-top: 0; }
+.controls, .actions { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.controls { margin-bottom: 1rem; }
+.controls label { display: flex; align-items: center; gap: .4rem; margin-right: .4rem; }
+button { min-height: 2.5rem; padding: .4rem .7rem; border-radius: .4rem; border: 1px solid #496980; background: #f5faff; color: #17233c; font: inherit; cursor: pointer; }
+button:hover { background: #dcedff; }
+button.danger { background: #9c2637; border-color: #9c2637; color: white; }
+:focus-visible, h3:focus { outline: 3px solid #2356b8; outline-offset: 3px; }
+table { width: 100%; border-collapse: collapse; }
+caption, th, td { padding: .45rem .25rem; text-align: left; }
+th, td { border-bottom: 1px solid #dae2eb; overflow-wrap: anywhere; }
+caption, [role=status] { color: #38536a; }
+[role=status] { min-height: 1.5rem; margin-bottom: 0; }
+dialog { width: min(28rem, calc(100vw - 2rem)); }
+dialog::backdrop { background: #14283f99; }
